@@ -678,14 +678,26 @@ function Renderer.RenderBusinessTool()
     if ImGui.BeginTabItem("产业工具") then
         if ImGui.BeginTabBar("产业标签页") then
             if ImGui.BeginTabItem("地堡") then
-                if ImGui.BeginColumns(3) then
-                    if ClickGUI.BeginCustomChildWindow("出售") then
-                        ImGui.PushFrameBgStyle(eFrameBgStyle.RED)
-                        ClickGUI.RenderFeature(eFeature.Business.Bunker.Sale.Price)
-                        ImGui.ResetFrameBgStyle()
-                        ClickGUI.RenderFeature(eFeature.Business.Bunker.Sale.NoXp)
-                        ClickGUI.RenderFeature(eFeature.Business.Bunker.Sale.Sell)
-                        ClickGUI.EndCustomChildWindow()
+                if ImGui.BeginColumns(3) then
+
+                    if ClickGUI.BeginCustomChildWindow("出售") then
+
+                        if CONFIG.yolo_mode then
+
+                            ImGui.PushFrameBgStyle(eFrameBgStyle.RED)
+
+                            ClickGUI.RenderFeature(eFeature.Business.Bunker.Sale.Price)
+
+                            ImGui.ResetFrameBgStyle()
+
+                        end
+
+                        ClickGUI.RenderFeature(eFeature.Business.Bunker.Sale.NoXp)
+
+                        ClickGUI.RenderFeature(eFeature.Business.Bunker.Sale.Sell)
+
+                        ClickGUI.EndCustomChildWindow()
+
                     end
 
                     ImGui.TableNextColumn()
@@ -719,14 +731,26 @@ function Renderer.RenderBusinessTool()
             end
 
             if ImGui.BeginTabItem("机库货物") then
-                if ImGui.BeginColumns(3) then
-                    if ClickGUI.BeginCustomChildWindow("出售") then
-                        ImGui.PushFrameBgStyle(eFrameBgStyle.RED)
-                        ClickGUI.RenderFeature(eFeature.Business.Hangar.Sale.Price)
-                        ImGui.ResetFrameBgStyle()
-                        ClickGUI.RenderFeature(eFeature.Business.Hangar.Sale.NoXp)
-                        ClickGUI.RenderFeature(eFeature.Business.Hangar.Sale.Sell)
-                        ClickGUI.EndCustomChildWindow()
+                if ImGui.BeginColumns(3) then
+
+                    if ClickGUI.BeginCustomChildWindow("出售") then
+
+                        if CONFIG.yolo_mode then
+
+                            ImGui.PushFrameBgStyle(eFrameBgStyle.RED)
+
+                            ClickGUI.RenderFeature(eFeature.Business.Hangar.Sale.Price)
+
+                            ImGui.ResetFrameBgStyle()
+
+                        end
+
+                        ClickGUI.RenderFeature(eFeature.Business.Hangar.Sale.NoXp)
+
+                        ClickGUI.RenderFeature(eFeature.Business.Hangar.Sale.Sell)
+
+                        ClickGUI.EndCustomChildWindow()
+
                     end
 
                     ImGui.TableNextColumn()
@@ -825,12 +849,22 @@ function Renderer.RenderBusinessTool()
             end
 
             if ImGui.BeginTabItem("夜总会") then
-                if ImGui.BeginColumns(3) then
-                    if ClickGUI.BeginCustomChildWindow("出售") then
-                        ImGui.PushFrameBgStyle(eFrameBgStyle.RED)
-                        ClickGUI.RenderFeature(eFeature.Business.Nightclub.Sale.Price)
-                        ImGui.ResetFrameBgStyle()
-                        ClickGUI.EndCustomChildWindow()
+                if ImGui.BeginColumns(3) then
+
+                    if CONFIG.yolo_mode then
+
+                        if ClickGUI.BeginCustomChildWindow("出售") then
+
+                            ImGui.PushFrameBgStyle(eFrameBgStyle.RED)
+
+                            ClickGUI.RenderFeature(eFeature.Business.Nightclub.Sale.Price)
+
+                            ImGui.ResetFrameBgStyle()
+
+                            ClickGUI.EndCustomChildWindow()
+
+                        end
+
                     end
 
                     if ClickGUI.BeginCustomChildWindow("保险箱") then
@@ -883,15 +917,28 @@ function Renderer.RenderBusinessTool()
             end
 
             if ImGui.BeginTabItem("特殊货物") then
-                if ImGui.BeginColumns(3) then
-                    if ClickGUI.BeginCustomChildWindow("出售") then
-                        ImGui.PushFrameBgStyle(eFrameBgStyle.RED)
-                        ClickGUI.RenderFeature(eFeature.Business.CrateWarehouse.Sale.Price)
-                        ImGui.ResetFrameBgStyle()
-                        ClickGUI.RenderFeature(eFeature.Business.CrateWarehouse.Sale.NoXp)
-                        ClickGUI.RenderFeature(eFeature.Business.CrateWarehouse.Sale.NoCrateback)
-                        ClickGUI.RenderFeature(eFeature.Business.CrateWarehouse.Sale.Sell)
-                        ClickGUI.EndCustomChildWindow()
+                if ImGui.BeginColumns(3) then
+
+                    if ClickGUI.BeginCustomChildWindow("出售") then
+
+                        if CONFIG.yolo_mode then
+
+                            ImGui.PushFrameBgStyle(eFrameBgStyle.RED)
+
+                            ClickGUI.RenderFeature(eFeature.Business.CrateWarehouse.Sale.Price)
+
+                            ImGui.ResetFrameBgStyle()
+
+                        end
+
+                        ClickGUI.RenderFeature(eFeature.Business.CrateWarehouse.Sale.NoXp)
+
+                        ClickGUI.RenderFeature(eFeature.Business.CrateWarehouse.Sale.NoCrateback)
+
+                        ClickGUI.RenderFeature(eFeature.Business.CrateWarehouse.Sale.Sell)
+
+                        ClickGUI.EndCustomChildWindow()
+
                     end
 
                     ImGui.TableNextColumn()
@@ -1072,7 +1119,7 @@ function Renderer.RenderMoneyTool()
 
                     if ImGui.BeginColumns(2) then
 
-                        if ClickGUI.BeginCustomChildWindow("Freeroam") then
+                        if ClickGUI.BeginCustomChildWindow("自由模式") then
 
                             ImGui.PushFrameBgStyle(eFrameBgStyle.RED)
 
